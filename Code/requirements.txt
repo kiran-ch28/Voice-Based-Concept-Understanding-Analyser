@@ -1,0 +1,11 @@
+streamlit
+openai-whisper
+sentence-transformers
+librosa
+soundfile
+matplotlib
+reportlab
+pytest
+nltk
+fastapi
+uvicorn
